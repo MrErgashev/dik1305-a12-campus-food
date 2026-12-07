@@ -1,0 +1,6 @@
+{
+  "id": "BUG-14",
+  "title": "Yetkazish · Xizmat haqi",
+  "step": "Burger qo‘shing va Yetkazib berish turini tanlang.",
+  "expect": "Yetkazish haqi 5 000 so‘m"
+}
