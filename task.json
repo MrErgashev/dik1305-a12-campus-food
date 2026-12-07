@@ -1,0 +1,6 @@
+{
+  "id": "BUG-18",
+  "title": "Tarix · Takroriy yozuv",
+  "step": "Bitta burgerga bitta buyurtma bering va Buyurtmalar tarixini tekshiring.",
+  "expect": "Tarixda bitta buyurtma bor"
+}
