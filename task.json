@@ -1,0 +1,6 @@
+{
+  "id": "BUG-04",
+  "title": "Qidiruv · Ortiqcha bo‘sh joy",
+  "step": "Qidiruv maydoniga har ikki tomonida bo‘sh joy bilan ‘ pizza ’ yozing.",
+  "expect": "Campus Pizza ko‘rinadi"
+}
