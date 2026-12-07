@@ -1,0 +1,6 @@
+{
+  "id": "BUG-17",
+  "title": "Buyurtma · Tasdiq holati",
+  "step": "Burger qo‘shing va buyurtma bering.",
+  "expect": "Qabul qilindi yozuvi chiqadi"
+}
