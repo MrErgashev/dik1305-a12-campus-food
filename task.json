@@ -1,0 +1,6 @@
+{
+  "id": "BUG-06",
+  "title": "Savatcha · Boshlang‘ich miqdor",
+  "step": "Bo‘sh savatchaga Campus Burger’ni bir marta qo‘shing.",
+  "expect": "Savatchada 1 ta burger ko‘rinadi"
+}
