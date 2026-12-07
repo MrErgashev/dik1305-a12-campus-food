@@ -1,0 +1,6 @@
+{
+  "id": "BUG-16",
+  "title": "Buyurtma · Bo‘sh savatcha",
+  "step": "Savatchaga taom qo‘shmasdan Buyurtma berish tugmasini bosing.",
+  "expect": "Bo‘sh savatchadagi buyurtma rad etiladi"
+}

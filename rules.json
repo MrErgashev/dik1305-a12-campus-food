@@ -1,0 +1,22 @@
+{
+  "burgerPrice": 25000,
+  "pizzaPrice": 60000,
+  "ignoreSearchCase": true,
+  "trimSearch": true,
+  "drinkCategory": "drink",
+  "startQuantity": 1,
+  "countQuantityInTotal": true,
+  "removeItem": true,
+  "canDecrease": true,
+  "pizzaLimit": 3,
+  "discountPercent": 10,
+  "acceptedPromo": "CAMPUS10",
+  "maxPromoUses": 1,
+  "deliveryFee": 5000,
+  "pickupFee": 0,
+  "allowEmptyOrder": true,
+  "confirmedStatus": "Qabul qilindi",
+  "receiptCopies": 1,
+  "clearAfterOrder": true,
+  "newestFirst": true
+}
