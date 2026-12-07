@@ -1,0 +1,6 @@
+{
+  "id": "BUG-08",
+  "title": "Savatcha · Qatorni o‘chirish",
+  "step": "Savatchaga burger qo‘shing va O‘chirish tugmasini bosing.",
+  "expect": "Burger savatchadan yo‘qoladi"
+}
