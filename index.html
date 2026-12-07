@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Food · A12</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header><b>Campus Food</b><span>DIK1305 · A12</span><button id="reset" type="button">Sinovni qayta boshlash</button></header>
+  <main>
+    <section class="task" aria-labelledby="task-title">
+      <span class="eyebrow" id="variant"></span>
+      <h1 id="task-title">Campus Food sinovi</h1>
+      <p id="step"></p><p id="expected"></p>
+    </section>
+    <div class="layout">
+      <section aria-labelledby="menu-title">
+        <h2 id="menu-title">Menyu</h2>
+        <div class="filters">
+          <label>Taom qidirish<input id="search" type="search" placeholder="Masalan, burger"></label>
+          <label>Menyu filtri<select id="category"><option value="all">Hammasi</option><option value="main">Asosiy taomlar</option><option value="side">Garnir</option><option value="drink">Ichimliklar</option></select></label>
+        </div>
+        <div id="menu"></div>
+      </section>
+      <div class="stack">
+        <section aria-labelledby="cart-title">
+          <h2 id="cart-title">Savatcha</h2><div id="cart"></div>
+          <label>Buyurtma turi<select id="delivery"><option value="pickup">Olib ketish</option><option value="delivery">Yetkazib berish</option></select></label>
+          <form id="promo-form"><label>Promo kod<input id="promo" placeholder="CAMPUS10" autocomplete="off"></label><button>Qo‘llash</button></form>
+          <dl><div><dt>Xizmat haqi</dt><dd id="fee"></dd></div><div><dt>Jami</dt><dd id="total"></dd></div></dl>
+          <button id="order" class="primary" type="button">Buyurtma berish</button>
+          <p id="message" role="status"></p>
+        </section>
+        <section aria-labelledby="orders-title"><h2 id="orders-title">Buyurtmalar tarixi</h2><div id="orders"></div></section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

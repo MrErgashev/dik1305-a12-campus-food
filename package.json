@@ -1,0 +1,7 @@
+{
+  "name": "dik1305-a12-campus-food",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "node serve.mjs"}
+}
