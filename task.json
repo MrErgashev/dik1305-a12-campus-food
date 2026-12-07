@@ -1,0 +1,6 @@
+{
+  "id": "BUG-09",
+  "title": "Savatcha · Kamaytirish",
+  "step": "Burger qo‘shing, miqdorni 2 taga oshiring va − ni bir marta bosing.",
+  "expect": "Miqdor yana 1 ta bo‘ladi"
+}
