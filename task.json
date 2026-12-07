@@ -1,0 +1,6 @@
+{
+  "id": "BUG-03",
+  "title": "Qidiruv · Katta va kichik harf",
+  "step": "Qidiruv maydoniga BURGER yozing.",
+  "expect": "Campus Burger va Chicken Burger ko‘rinadi"
+}
