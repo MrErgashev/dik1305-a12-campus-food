@@ -1,0 +1,6 @@
+{
+  "id": "BUG-19",
+  "title": "Buyurtma · Savatchani tozalash",
+  "step": "Burger qo‘shib, buyurtmani yakunlang. Keyin savatchani tekshiring.",
+  "expect": "Savatcha bo‘shaydi"
+}
