@@ -1,0 +1,6 @@
+{
+  "id": "BUG-10",
+  "title": "Ombor · Pizza zaxirasi",
+  "step": "Savatchadagi pizza sonini 4 taga yetkazishga urinib ko‘ring.",
+  "expect": "Miqdor 3 tadan oshmaydi"
+}
