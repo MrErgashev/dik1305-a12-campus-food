@@ -1,0 +1,6 @@
+{
+  "id": "BUG-13",
+  "title": "Chegirma · Bir martalik qo‘llash",
+  "step": "Bitta burgerga CAMPUS10 ni ketma-ket ikki marta qo‘llang.",
+  "expect": "Chegirma bir marta qo‘llanadi. Jami 22 500 so‘m"
+}
