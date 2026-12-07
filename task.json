@@ -1,0 +1,6 @@
+{
+  "id": "BUG-20",
+  "title": "Tarix · Eng yangi buyurtma",
+  "step": "Ketma-ket ikki marta buyurtma bering.",
+  "expect": "№2 buyurtma tarixning yuqorisida ko‘rinadi"
+}
