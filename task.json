@@ -1,0 +1,6 @@
+{
+  "id": "BUG-05",
+  "title": "Filtr · Ichimliklar",
+  "step": "Menyuda Ichimliklar filtrini tanlang.",
+  "expect": "Faqat Cola ko‘rinadi"
+}
